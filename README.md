@@ -12,6 +12,7 @@ IdeAgent helps short-film and reel creators plan content built around movies, ch
 
 ## Table of Contents
 
+- [Getting Started](#getting-started)
 - [Core Design Principle](#core-design-principle)
 - [Data Model](#data-model)
 - [Enrichment Pipeline](#enrichment-pipeline)
@@ -24,6 +25,113 @@ IdeAgent helps short-film and reel creators plan content built around movies, ch
 - [Relation to Base Paper](#relation-to-base-paper)
 - [Feasibility Plan](#feasibility-plan)
 - [Design Decisions: What Was Explicitly Rejected](#design-decisions-what-was-explicitly-rejected)
+
+---
+
+## Getting Started
+
+### What you need
+- **Python 3.10+** and **Node.js 20+**
+- A **PostgreSQL database with the `pgvector` extension** (the project uses Supabase)
+- API keys, below. The minimum to ask questions is `DATABASE_URL` and `GROQ_API_KEY`.
+
+### 1. Install the backend
+```bash
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+This installs PyTorch and sentence-transformers, so expect a few GB. The first run also downloads the embedding model (about 270 MB, cached afterwards).
+
+> `requirements.txt` pins `transformers<5` and `sentence-transformers<4` on purpose. The nomic embedding model's custom code does not work with transformers 5.x.
+
+### 2. Configure your keys
+```bash
+cp .env.example .env
+```
+Then fill in `.env` (it is git-ignored — never commit it):
+
+| Variable | Needed for | Where to get it |
+|---|---|---|
+| `DATABASE_URL` | **Everything** | Supabase → Project Settings → Database → Connection string → URI |
+| `GROQ_API_KEY` | **Everything** (query rewriting, scoring, enrichment) | https://console.groq.com/keys |
+| `TMDB_API_KEY` | Adding movies/characters, and live lookup of movies missing from the DB | https://www.themoviedb.org/settings/api |
+| `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET` | Adding songs, and live lookup of songs missing from the DB | https://developer.spotify.com/dashboard |
+| `LASTFM_API_KEY` | *Optional* — live trend signal for songs. Without it, ranking simply skips the trend term | https://www.last.fm/api/account/create |
+
+`GEMINI_API_KEY` is no longer used.
+
+### 3. Set up the database
+The database must have the four tables (`movies`, `characters`, `relationships`, `songs`) and the `vector` extension.
+
+- **A fresh database:** run [db/schema.sql](db/schema.sql) in the Supabase SQL editor (Project → SQL Editor → New query). It is safe to re-run.
+- **The shared team database:** it is already set up. **Do not re-run the schema or change tables without agreeing with the team.**
+
+Optionally load the sample rows with [db/seed.sql](db/seed.sql) (no embeddings), then fill the database by following "Adding data" below.
+
+### 4. Ask a question
+**Command line**
+```bash
+python -m pipeline.rag "Find me a song that captures the emotional intensity of Interstellar"
+```
+
+**Web app** — build the frontend once, then start the server:
+```bash
+cd frontend && npm install && npm run build && cd ..
+uvicorn pipeline.api:app
+```
+Open http://localhost:8000. The server loads the embedding model at startup, so give it a few seconds. Run it from the repository root.
+
+**Frontend development** (hot reload): keep `uvicorn pipeline.api:app` running, then in another terminal run `cd frontend && npm run dev` and open the URL Vite prints. It proxies `/api` to port 8000.
+
+### Adding data
+1. Add movies, characters, relationships or songs to [data/batch.json](data/batch.json).
+2. Run the enrichment pipeline (scrape → LLM synthesis → embed → upsert):
+   ```bash
+   python -m pipeline.run_batch              # uses data/batch.json
+   python -m pipeline.run_batch --dry-run    # only checks the database connection
+   ```
+It is idempotent (rows that already have an embedding are skipped) and deliberately slow, to stay inside Groq's rate limits. Note that **it writes to the database**.
+
+### Tests and evaluation
+```bash
+python tests/test_search_db.py     # fuzzy lookup and de-duplication
+python tests/test_trend.py         # Last.fm trend signal
+python tests/test_eval.py          # evaluation metrics and harness
+```
+These run offline with no database, no keys and no network.
+
+The P@k evaluation compares retrieval variants against human labels:
+```bash
+python -m pipeline.eval.make_pool    # collect candidates (reads the DB, calls Groq) -> pipeline/eval/pool.json
+# label every candidate in pool.json:  "relevant": true / false
+python -m pipeline.eval.run_eval     # P@1/3/5, MRR, bootstrap intervals, lambda sweep
+```
+See [TODO.md](TODO.md) for the full procedure and the open decisions.
+
+### Project layout
+```
+pipeline/
+  rag.py            question -> intent -> lookup -> rewrite -> search -> score -> answer (CLI + library)
+  api.py            FastAPI server (POST /api/search, serves the built frontend)
+  search_db.py      name lookup and pgvector search
+  live_enrich.py    in-memory lookup of entities missing from the DB (TMDB / Wikipedia / Spotify)
+  trend.py          live Last.fm trend signal for songs
+  llm.py            all Groq calls: retries, backoff, friendly errors
+  llm_synthesize.py description + core emotional logic from scraped facts
+  run_batch.py      enrichment pipeline (writes to the DB)
+  eval/             P@k evaluation harness
+frontend/           React + Tailwind app (Vite)
+db/                 schema.sql, seed.sql
+tests/              offline tests
+```
+
+### Troubleshooting
+- **"Frontend not built" page at `/`** — run `cd frontend && npm install && npm run build`.
+- **`429` / "rate-limited" errors** — the Groq model allows about 8,000 tokens per minute and only 1,000 *output* tokens per minute. Requests are retried automatically; if it still fails, wait a minute. Roughly 1–2 questions per minute is the ceiling on the free tier.
+- **`AttributeError: 'NomicBertModel' ... get_extended_attention_mask`** — transformers 5.x was installed. Run `pip install "transformers>=4.44,<5" "sentence-transformers>=3.2,<4"`.
+- **`DATABASE_URL is not set` / `GROQ_API_KEY not set`** — check that `.env` is in the repository root and saved.
+- **No trend badges** — `LASTFM_API_KEY` is missing (that is fine), or Last.fm did not recognise the songs.
 
 ---
 

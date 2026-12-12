@@ -32,13 +32,29 @@ _MIN_FUZZY_CHARS = 3     # shorter queries only match exactly
 _MIN_COVERAGE = 0.5      # query words must make up at least half of the matched name
 
 
-def _words(text: str) -> list[str]:
-    """Lowercase words with punctuation and a leading 'the' removed."""
-    n = "".join(ch if ch.isalnum() or ch.isspace() else " " for ch in text.lower())
-    words = n.split()
-    if len(words) > 1 and words[0] == "the":
-        words = words[1:]
-    return words
+# Words that carry no identity in a name; "&" is read as "and", so "Batman & Joker" == "Batman and the Joker".
+_STOPWORDS = {"and", "the", "of"}
+
+
+# Words users add around a name ("rancho and farhan relationship", "the song Believer"). They describe the
+# kind of record, not its name, so they are dropped from the QUERY side only; stored names keep them.
+_QUERY_NOISE = {
+    "relationship", "relationships", "dynamic", "dynamics", "duo", "pair", "friendship", "bond", "connection",
+    "character", "characters", "movie", "movies", "film", "films", "song", "songs", "between",
+}
+
+
+def _words(text: str, query: bool = False) -> list[str]:
+    """
+    Lowercase words with punctuation removed, "&" read as "and", and stopwords dropped.
+    With query=True it also drops possessives ("farhan's" -> "farhan") and descriptive words.
+    """
+    t = text.lower().replace("&", " and ")
+    if query:
+        t = re.sub(r"['\u2019]s\b", "", t)
+    n = "".join(ch if ch.isalnum() or ch.isspace() else " " for ch in t)
+    words = [w for w in n.split() if w not in _STOPWORDS]
+    return [w for w in words if w not in _QUERY_NOISE] if query else words
 
 
 def _normalise(name: str) -> str:
@@ -52,9 +68,10 @@ def _fuzzy_score(query: str, candidate: str) -> float | None:
     Every query word must appear in the candidate as a WHOLE word (so "Up" does
     not match "Superman"), and the query words must cover at least half of the
     candidate's words (so "Up" does not match "Pump It Up"). Bracketed parts of
-    the candidate such as "(feat. X)" are ignored when counting.
+    the candidate such as "(feat. X)" are ignored when counting, and "and" / "&" /
+    "the" / "of" are ignored on both sides ("Cooper and Murph" matches "Cooper & Murph").
     """
-    q = _words(query)
+    q = _words(query, query=True)
     if not q or len(" ".join(q)) < _MIN_FUZZY_CHARS:
         return None
     c = _words(re.sub(r"[\(\[].*?[\)\]]", " ", candidate))
@@ -64,49 +81,58 @@ def _fuzzy_score(query: str, candidate: str) -> float | None:
     return coverage if coverage >= _MIN_COVERAGE else None
 
 
-def get_entity_by_name(conn: psycopg2.extensions.connection, name: str) -> dict | None:
+_TYPE_ALIASES = {"movies": "movie", "characters": "character", "relationships": "relationship", "songs": "song"}
+
+
+def _norm_type(entity_type: str | None) -> str | None:
+    t = (entity_type or "").strip().lower()
+    t = _TYPE_ALIASES.get(t, t)
+    return t if t in {lk[0] for lk in _LOOKUPS} else None
+
+
+def get_entity_by_name(
+    conn: psycopg2.extensions.connection,
+    name: str,
+    prefer_type: str | None = None,
+) -> dict | None:
     """
     Find one entity (movie, character, relationship or song) matching `name`.
 
-    Tries a case-insensitive exact match across all tables first, then a
-    whole-word fuzzy match ("Joker" ~ "The Joker", "Dr Brand" ~ "Dr. Amelia
-    Brand"; see _fuzzy_score). The best-covering, then shortest, name wins.
+    Every record whose name equals `name` (case-insensitive) or fuzzy-matches it
+    (whole words, see _fuzzy_score: "Joker" ~ "The Joker", "Dr Brand" ~ "Dr. Amelia
+    Brand", "Cooper and Murph" ~ "Cooper & Murph") is a candidate. The best is chosen by
+        1. match quality   (an exact name or a full-coverage match beats a partial one),
+        2. `prefer_type`   (the type the question's intent names, e.g. "character"),
+        3. exact over fuzzy, then the shorter name, then table order.
+    So when several record types share a name, the intended type wins ("Joker" the
+    character over "Joker" the movie), but a wrong type guess never beats a clearly better match.
 
     Returns a dict with keys: id, type, name, description, core_emotional_logic
     or None if nothing is found.
     """
+    prefer = _norm_type(prefer_type)
+    tokens = _words(name, query=True)
+    fuzzy_ok = bool(tokens) and len(" ".join(tokens)) >= _MIN_FUZZY_CHARS
+    best = None  # (key, entity)
     with conn.cursor() as cur:
-        # Pass 1: exact (case-insensitive)
         for entity_type, table, col in _LOOKUPS:
+            where, params = f"LOWER({col}) = LOWER(%s)", [name]
+            if fuzzy_ok:
+                where += " OR (" + " AND ".join([f"LOWER({col}) LIKE %s"] * len(tokens)) + ")"
+                params += [f"%{t}%" for t in tokens]
             cur.execute(
-                f"SELECT id, {col}, description, core_emotional_logic FROM {table} "
-                f"WHERE LOWER({col}) = LOWER(%s) LIMIT 1",
-                (name,),
-            )
-            row = cur.fetchone()
-            if row:
-                return _row_to_entity(entity_type, row)
-
-        # Pass 2: fuzzy — whole-word match, scored by how much of the name the query covers
-        tokens = _words(name)
-        if not tokens or len(" ".join(tokens)) < _MIN_FUZZY_CHARS:
-            return None
-        best = None  # ((coverage, -len(name)), entity)
-        for entity_type, table, col in _LOOKUPS:
-            cond = " AND ".join([f"LOWER({col}) LIKE %s"] * len(tokens))
-            cur.execute(
-                f"SELECT id, {col}, description, core_emotional_logic FROM {table} "
-                f"WHERE {col} IS NOT NULL AND {cond}",
-                [f"%{t}%" for t in tokens],
+                f"SELECT id, {col}, description, core_emotional_logic FROM {table} WHERE {col} IS NOT NULL AND ({where})",
+                params,
             )
             for row in cur.fetchall():
-                score = _fuzzy_score(name, row[1])
-                if score is None:
+                exact = row[1].strip().lower() == name.strip().lower()
+                quality = 1.0 if exact else (_fuzzy_score(name, row[1]) if fuzzy_ok else None)
+                if quality is None:
                     continue
-                key = (score, -len(row[1]))
+                key = (quality, entity_type == prefer, exact, -len(row[1]))
                 if best is None or key > best[0]:
                     best = (key, _row_to_entity(entity_type, row))
-        return best[1] if best else None
+    return best[1] if best else None
 
 
 def _row_to_entity(entity_type: str, row: tuple) -> dict:

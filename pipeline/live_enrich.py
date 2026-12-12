@@ -20,6 +20,10 @@ from pipeline import llm_synthesize
 from pipeline.scrapers import spotify, tmdb, wiki
 from pipeline.search_db import _fuzzy_score
 
+# Why the most recent enrich_live() call returned None (None after a success). It lets callers
+# such as the evaluation harness tell "the lookup failed" (network, API key) from "no such title".
+LAST_ERROR: str | None = None
+
 _MAX_CACHE = 128
 _cache: dict[tuple, dict] = {}   # successes only, so a transient failure is retried
 
@@ -71,6 +75,8 @@ def enrich_live(name: str, kind: str | None = None, context: str | None = None) 
     kind:    "movie", "character" or "song" (defaults to "movie" when unknown).
     context: the movie title for a character, or the artist for a song.
     """
+    global LAST_ERROR
+    LAST_ERROR = None
     kind = (kind or "movie").lower()
     key = (kind, name.strip().lower(), (context or "").strip().lower())
     if key in _cache:
@@ -84,12 +90,15 @@ def enrich_live(name: str, kind: str | None = None, context: str | None = None) 
         elif kind == "song":
             found = _song(name, context)
         else:
+            LAST_ERROR = f"unsupported type {kind!r}"
             return None
     except Exception as exc:  # network, missing API key, bad LLM JSON ...
-        print(f"       live: lookup for {name!r} failed — {type(exc).__name__}: {str(exc)[:120]}")
+        LAST_ERROR = f"{type(exc).__name__}: {str(exc)[:120]}"
+        print(f"       live: lookup for {name!r} failed — {LAST_ERROR}")
         return None
 
     if not found:
+        LAST_ERROR = "no matching title"
         return None
     entity = {"id": None, "source": "live", **found}
     if len(_cache) >= _MAX_CACHE:

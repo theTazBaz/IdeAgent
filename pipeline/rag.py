@@ -89,8 +89,8 @@ The database contains four types of records: movies, characters, relationships, 
 
 Analyze the user's query and respond with ONLY a JSON object with these exact fields:
 {{
-  "reference_entity": "<name of the specific movie, character, or song the user mentions, or null>",
-  "reference_type": "<what the reference entity is: movie | character | song | null>",
+  "reference_entity": "<just the name of the specific movie, character, pair of characters, or song the user mentions, without words like 'movie', 'song' or 'relationship' (for a pair, e.g. 'Rancho and Farhan'), or null>",
+  "reference_type": "<what the reference entity is: movie | character | relationship (a pair of characters) | song | null>",
   "reference_context": "<for a character: the movie it is from; for a song: the artist; otherwise null>",
   "target_type": "<what they want to find: movies | characters | relationships | songs | null>",
   "matching_concept": "<the attribute they want to match, e.g. 'emotional intensity', 'tone', 'character dynamic'>"
@@ -113,11 +113,11 @@ def step_a_extract_intent(client: Groq, query: str) -> dict:
 # ------------------------------------------------------------------
 # Step B: Context retrieval (DB)
 # ------------------------------------------------------------------
-def step_b_get_context(conn, reference_entity: str | None) -> dict | None:
+def step_b_get_context(conn, reference_entity: str | None, reference_type: str | None = None) -> dict | None:
     if not reference_entity:
         return None
     print(f"  [B] Fetching '{reference_entity}' from database …")
-    entity = get_entity_by_name(conn, reference_entity)
+    entity = get_entity_by_name(conn, reference_entity, prefer_type=reference_type)
     if entity:
         print(f"       Found: [{entity['type']}] {entity['name']}")
     else:
@@ -246,6 +246,15 @@ Return ONLY valid JSON in exactly this shape:
 }}
 """
 
+_KNOWN_REFERENCE_CAUTION = """
+IMPORTANT: {reason}
+The user's reference WAS found and described in our database, so do not say that it is missing or unknown.
+The problem is only that none of the candidates below is a close match for it.
+- The summary must start by saying plainly that these are the nearest entries, not a confident match.
+- Keep "why" and "idea" tentative ("might", "could"), and base them only on the entries above.
+- Give low scores if nothing plausibly fits.
+"""
+
 _LOW_CONFIDENCE_CAUTION = """
 IMPORTANT: {reason}
 You have NO information about anything the user mentions that is not listed above, so do not claim to know it.
@@ -279,6 +288,7 @@ def score_candidates(
     confidence: str = "high",
     reason: str = "",
     write_text: bool = True,
+    reference_found: bool = False,
 ) -> tuple[str, dict[int, dict]]:
     """
     One LLM call: score every shortlisted candidate with the rubric.
@@ -298,7 +308,7 @@ def score_candidates(
             f"    Description: {r['description']}\n"
             f"    Core emotional logic: {r['core_emotional_logic']}"
         )
-    caution = _LOW_CONFIDENCE_CAUTION.format(reason=reason) if confidence == "low" else ""
+    caution = (_KNOWN_REFERENCE_CAUTION if reference_found else _LOW_CONFIDENCE_CAUTION).format(reason=reason) if confidence == "low" else ""
     write_rule = (
         f'Write "why" and "idea" ONLY for the {WRITE_TOP} candidates you score highest; use empty strings for all the others.'
         if write_text else
@@ -381,13 +391,14 @@ def step_e_generate_answer(
     reason: str = "",
     lam_cos: float = LAMBDA_COS,
     lam_r: float = LAMBDA_R,
+    reference_found: bool = False,
 ) -> dict:
     """
     Reasoning scorer + final answer. Returns
     {"summary": str, "ideas": [{rank, type, name, similarity, r_score, score, dims, why, idea}]}.
     """
     print("  [E] Scoring candidates and writing the answer …\n")
-    summary, scores = score_candidates(client, query, results, confidence, reason)
+    summary, scores = score_candidates(client, query, results, confidence, reason, reference_found=reference_found)
 
     if scores:
         trends = trend.get_trends(results)   # songs only; {} if Last.fm is unavailable
@@ -442,7 +453,7 @@ def retrieve(
 
     entity = None
     if rewrite:
-        entity = step_b_get_context(conn, reference_entity)
+        entity = step_b_get_context(conn, reference_entity, intent.get("reference_type"))
         if entity is None and reference_entity and live:
             entity = step_b2_live_lookup(intent)
 
@@ -471,7 +482,7 @@ def run_rag_data(query: str, client: Groq | None = None) -> dict:
         intent, entity, results = r["intent"], r["entity"], r["results"]
         confidence, confidence_reason = assess_confidence(intent, entity, results)
         answer = (
-            step_e_generate_answer(client, query, results, confidence, confidence_reason)
+            step_e_generate_answer(client, query, results, confidence, confidence_reason, reference_found=entity is not None)
             if results else {"summary": "", "ideas": []}
         )
 

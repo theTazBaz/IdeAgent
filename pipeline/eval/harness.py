@@ -18,7 +18,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from pipeline import db, llm, rag
+from pipeline import db, live_enrich, llm, rag
 
 EVAL_DIR = Path(__file__).resolve().parent
 CACHE_PATH = EVAL_DIR / "cache.json"
@@ -64,11 +64,14 @@ def collect(conn, client, query: str, rec: dict | None = None) -> dict:
     if "rewrite+live" not in variants:
         needs_live = bool(intent.get("reference_entity")) and variants["rewrite"]["entity_source"] is None
         if needs_live:
+            live_enrich.LAST_ERROR = None
             r = rag.retrieve(conn, client, query, rewrite=True, live=True, intent=intent)
             variants["rewrite+live"] = {
                 "search_string": r["search_string"],
                 "entity_source": r["entity"].get("source") if r["entity"] else None,
                 "results": _slim(r["results"]),
+                # "ok", or why the live lookup returned nothing ("ConnectError: ..." = network, not a missing title)
+                "live_status": "ok" if r["entity"] else (live_enrich.LAST_ERROR or "no result"),
             }
             full = r
         else:  # nothing differs from plain rewrite
@@ -86,13 +89,27 @@ def scores_by_idx(rec: dict) -> dict[int, dict]:
     return {s["idx"]: {k: v for k, v in s.items() if k != "idx"} for s in rec["scores"]}
 
 
-def collect_all(queries: list[str], *, refresh: bool = False, limit: int | None = None) -> dict:
-    """Collect every query (resumable); returns the whole cache."""
+def collect_all(
+    queries: list[str],
+    *,
+    refresh: bool = False,
+    limit: int | None = None,
+    redo: list[str] | None = None,
+) -> dict:
+    """
+    Collect every query (resumable); returns the whole cache.
+
+    redo: re-collect only the queries containing any of these substrings (case-insensitive),
+          e.g. after fixing a bug that affects them; everything else stays cached.
+    """
     # Rate limits are per minute — be willing to wait a full minute rather than fail.
     llm.MAX_WAIT_S = 75.0
     llm.MAX_ATTEMPTS = 6
 
     cache = {} if refresh else load_json(CACHE_PATH, {})
+    for q in queries:
+        if any(s.lower() in q.lower() for s in redo or []):
+            cache.pop(q, None)
     client = llm.get_client()
     conn = db.get_conn()
     try:

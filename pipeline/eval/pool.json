@@ -59,32 +59,37 @@
         "relevant": null
       },
       {
+        "name": "Norman fucking Rockwell — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Count Me Out — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Father Stretch My Hands Pt. 1 — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Can't Have Everything — Drake",
+        "type": "song",
+        "relevant": null
+      },
+      {
         "name": "Novacane — Frank Ocean",
         "type": "song",
         "relevant": null
       },
       {
-        "name": "True Love — Kanye West",
+        "name": "Smooth Criminal - 2012 Remaster — Michael Jackson",
         "type": "song",
         "relevant": null
       },
       {
         "name": "Experience — Ludovico Einaudi",
-        "type": "song",
-        "relevant": null
-      },
-      {
-        "name": "BACK TO ME — ¥$",
-        "type": "song",
-        "relevant": null
-      },
-      {
-        "name": "Time — Hans Zimmer",
-        "type": "song",
-        "relevant": null
-      },
-      {
-        "name": "Run It Up — Hanumankind",
         "type": "song",
         "relevant": null
       }
@@ -120,12 +125,17 @@
         "relevant": null
       },
       {
+        "name": "True Love — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
         "name": "I'm Still Standing - From \"Sing\" Original Motion Picture Soundtrack — Taron Egerton",
         "type": "song",
         "relevant": null
       },
       {
-        "name": "True Love — Kanye West",
+        "name": "Undefined Calx — Undefined Calx",
         "type": "song",
         "relevant": null
       },
@@ -155,7 +165,22 @@
         "relevant": null
       },
       {
+        "name": "The Chain - 2004 Remaster — Fleetwood Mac",
+        "type": "song",
+        "relevant": null
+      },
+      {
         "name": "I Wanna Be Yours — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "790001 (Outro) — Sono Lem",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "From My Window — Juice WRLD",
         "type": "song",
         "relevant": null
       },
@@ -166,21 +191,6 @@
       },
       {
         "name": "drivers license — Olivia Rodrigo",
-        "type": "song",
-        "relevant": null
-      },
-      {
-        "name": "bad guy — Billie Eilish",
-        "type": "song",
-        "relevant": null
-      },
-      {
-        "name": "790001 (Outro) — Sono Lem",
-        "type": "song",
-        "relevant": null
-      },
-      {
-        "name": "good 4 u — Olivia Rodrigo",
         "type": "song",
         "relevant": null
       }
@@ -195,16 +205,6 @@
       "matching_concept": "descent into chaos"
     },
     "candidates": [
-      {
-        "name": "Sunflower - Spider-Man: Into the Spider-Verse — Post Malone",
-        "type": "song",
-        "relevant": null
-      },
-      {
-        "name": "Tujhko Jo Paaya — Pritam",
-        "type": "song",
-        "relevant": null
-      },
       {
         "name": "Exit Music (For A Film) — Radiohead",
         "type": "song",
@@ -246,7 +246,22 @@
         "relevant": null
       },
       {
-        "name": "Hit 'Em Up - Single Version — 2Pac",
+        "name": "New Divide — Linkin Park",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Every Breath You Take — The Police",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Know The End — Phoebe Bridgers",
         "type": "song",
         "relevant": null
       },
@@ -261,12 +276,315 @@
         "relevant": null
       },
       {
+        "name": "Smooth Criminal - 2012 Remaster — Michael Jackson",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Heat Waves — Glass Animals",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Norman fucking Rockwell — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Hit 'Em Up - Single Version — 2Pac",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "Find a song that matches the family bond in Coco": {
+    "intent": {
+      "reference_entity": "Coco",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "family bond"
+    },
+    "candidates": [
+      {
+        "name": "family ties (with Kendrick Lamar) — Baby Keem",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wanna Be Yours — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Are Rafta Rafta Dekho — Kishore Kumar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Saibo — Sachin-Jigar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "AT THE PARTY (feat. Pharrell Williams & Travis Scott) — Kid Cudi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wanna Love You — Akon",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "From My Window — Juice WRLD",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Lonely — Akon",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Under The Influence — Chris Brown",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Tum Se Hi — Pritam",
+        "type": "song",
+        "relevant": null
+      },
+      {
         "name": "Resonance — Home",
         "type": "song",
         "relevant": null
       },
       {
-        "name": "RUN IT BACK! — Craig Xen",
+        "name": "Summer Of '69 — Bryan Adams",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Washing Machine Heart — Mitski",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Immigrant Song - Remaster — Led Zeppelin",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Every Breath You Take — The Police",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "drivers license — Olivia Rodrigo",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "790001 (Outro) — Sono Lem",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Cornfield Chase — Hans Zimmer",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for the class tension in Parasite": {
+    "intent": {
+      "reference_entity": "Parasite",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "class tension"
+    },
+    "candidates": [
+      {
+        "name": "Creep — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "New Divide — Linkin Park",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Sunflower - Spider-Man: Into the Spider-Verse — Post Malone",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Motion Sickness — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Every Breath You Take — The Police",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "good 4 u — Olivia Rodrigo",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Know The End — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Calling (Spider-Man: Across the Spider-Verse) (Metro Boomin & Swae Lee, NAV, feat. A Boogie Wit da Hoodie) — Metro Boomin",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "5 to 50 (feat. India) — Benny The Butcher",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Thiago Silva — Dave",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Novacane — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Aadat Se Majboor — Salim–Sulaiman",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Count Me Out — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Hit 'Em Up - Single Version — 2Pac",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "From My Window — Juice WRLD",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wanna Be Yours — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Washing Machine Heart — Mitski",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song that feels like the multiverse chaos of Everything Everywhere All at Once": {
+    "intent": {
+      "reference_entity": "Everything Everywhere All at Once",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "multiverse chaos"
+    },
+    "candidates": [
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Every Breath You Take — The Police",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "New Divide — Linkin Park",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Feel It (From “Invincible”) — d4vd",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Starman - 2012 Remaster — David Bowie",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Radioactive — Imagine Dragons",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Am I Dreaming (Metro Boomin & A$AP Rocky, Roisee) — Metro Boomin",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Novacane — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Counting Stars — OneRepublic",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Norman fucking Rockwell — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Father Stretch My Hands Pt. 1 — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Count Me Out — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Can't Have Everything — Drake",
         "type": "song",
         "relevant": null
       },
@@ -281,13 +599,2127 @@
         "relevant": null
       },
       {
+        "name": "Experience — Ludovico Einaudi",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for Cooper leaving his daughter Murph": {
+    "intent": {
+      "reference_entity": "Cooper",
+      "reference_type": "character",
+      "reference_context": "Interstellar",
+      "target_type": "songs",
+      "matching_concept": "emotional intensity"
+    },
+    "candidates": [
+      {
+        "name": "I Wanna Be Yours — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Motion Sickness — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Exit Music (For A Film) — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bye Bye Bye — *NSYNC",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Kyoto — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Will Survive — Demi Lovato",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I'm Still Standing - From \"Sing\" Original Motion Picture Soundtrack — Taron Egerton",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "K. — Cigarettes After Sex",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "New Divide — Linkin Park",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "good 4 u — Olivia Rodrigo",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Experience — Ludovico Einaudi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "790001 (Outro) — Sono Lem",
+        "type": "song",
+        "relevant": null
+      },
+      {
         "name": "Count Me Out — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Norman fucking Rockwell — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Cry — Cigarettes After Sex",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Novacane — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Summer Of '69 — Bryan Adams",
         "type": "song",
         "relevant": null
       },
       {
         "name": "I Know The End — Phoebe Bridgers",
         "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song that matches the tragic dynamic of Batman and the Joker": {
+    "intent": {
+      "reference_entity": "Batman and the Joker",
+      "reference_type": null,
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "tragic dynamic"
+    },
+    "candidates": [
+      {
+        "name": "Every Breath You Take — The Police",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "New Divide — Linkin Park",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "AT THE PARTY (feat. Pharrell Williams & Travis Scott) — Kid Cudi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Exit Music (For A Film) — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wanna Be Yours — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Double Life - From \"Despicable Me 4\" — Pharrell Williams",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Sunflower - Spider-Man: Into the Spider-Verse — Post Malone",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Tiffany — Billy Khan",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "drivers license — Olivia Rodrigo",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Hit 'Em Up - Single Version — 2Pac",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Novacane — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "From My Window — Juice WRLD",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "The Scientist — Coldplay",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Summer Of '69 — Bryan Adams",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Radioactive — Imagine Dragons",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "790001 (Outro) — Sono Lem",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for the dream-within-a-dream feeling of Inception": {
+    "intent": {
+      "reference_entity": "Inception",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "dream-within-a-dream feeling"
+    },
+    "candidates": [
+      {
+        "name": "Time — Hans Zimmer",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Am I Dreaming (Metro Boomin & A$AP Rocky, Roisee) — Metro Boomin",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Eternal Undefined — UNDEFINED",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bad As I Used To Be (From F1® The Movie) — Chris Stapleton",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Immigrant Song - Remaster — Led Zeppelin",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Novacane — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Believer — Imagine Dragons",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "From My Window — Juice WRLD",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Undefined Calx — Undefined Calx",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Experience — Ludovico Einaudi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Norman fucking Rockwell — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Know The End — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Count Me Out — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Smooth Criminal - 2012 Remaster — Michael Jackson",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Summer Of '69 — Bryan Adams",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for the obsession and perfectionism in Black Swan": {
+    "intent": {
+      "reference_entity": "Black Swan",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "obsession and perfectionism"
+    },
+    "candidates": [
+      {
+        "name": "Silver Soul — Beach House",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Summer Of '69 — Bryan Adams",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Every Breath You Take — The Police",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Perfect - Acoustic — Ed Sheeran",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Novacane — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "From My Window — Juice WRLD",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Creep — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Heat Waves — Glass Animals",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Mirrors — Justin Timberlake",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Know The End — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Experience — Ludovico Einaudi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Heaven — Bryan Adams",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Wonderwall - Remastered — Oasis",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Thiago Silva — Dave",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "What movies feel like La La Land?": {
+    "intent": {
+      "reference_entity": "La La Land",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "feel"
+    },
+    "candidates": [
+      {
+        "name": "La La Land",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Jurassic Park",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inglourious Basterds",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Spirited Away",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Pan's Labyrinth",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Pulp Fiction",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Guardians of the Galaxy",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Heat",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Blade Runner",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Eternal Sunshine of the Spotless Mind",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Requiem for a Dream",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Her",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "There Will Be Blood",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Black Swan",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Interstellar",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Kabhi Khushi Kabhie Gham",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "Movies about sacrificing everything for your child like Interstellar": {
+    "intent": {
+      "reference_entity": "Interstellar",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "sacrificing everything for your child"
+    },
+    "candidates": [
+      {
+        "name": "Interstellar",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Guardians of the Galaxy",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inception",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Blade Runner 2049",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Oppenheimer",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Gladiator",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Schindler's List",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Blade Runner",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "2001: A Space Odyssey",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Kabhi Khushi Kabhie Gham",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Requiem for a Dream",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Ex Machina",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Like Stars on Earth",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "There Will Be Blood",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Pan's Labyrinth",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "Movies with a bittersweet romance like Eternal Sunshine of the Spotless Mind": {
+    "intent": {
+      "reference_entity": "Eternal Sunshine of the Spotless Mind",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "bittersweet romance"
+    },
+    "candidates": [
+      {
+        "name": "Eternal Sunshine of the Spotless Mind",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Nightcrawler",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Shining",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Casablanca",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "La La Land",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Interstellar",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Her",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Black Swan",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Grand Budapest Hotel",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Requiem for a Dream",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Memento",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Trainspotting",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Ex Machina",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "Movies about loneliness and technology like Her": {
+    "intent": {
+      "reference_entity": "Her",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "themes of loneliness and technology"
+    },
+    "candidates": [
+      {
+        "name": "Her",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Eternal Sunshine of the Spotless Mind",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Yeh Jawaani Hai Deewani",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Ex Machina",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Interstellar",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Matrix",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Arrival",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Social Network",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Queen",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Dune",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "2001: A Space Odyssey",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Requiem for a Dream",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "Movies about a split identity like Fight Club": {
+    "intent": {
+      "reference_entity": "Fight Club",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "split identity"
+    },
+    "candidates": [
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Heat",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Eternal Sunshine of the Spotless Mind",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inglourious Basterds",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Yeh Jawaani Hai Deewani",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "V for Vendetta",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Blade Runner 2049",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Social Network",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inception",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Trainspotting",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Requiem for a Dream",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Joker",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Mad Max: Fury Road",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "No Country for Old Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "American Psycho",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "There Will Be Blood",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Ex Machina",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "Movies with a moral dilemma for the hero like The Dark Knight": {
+    "intent": {
+      "reference_entity": "The Dark Knight",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "moral dilemma for the hero"
+    },
+    "candidates": [
+      {
+        "name": "The Dark Knight",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Dark Knight Rises",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Batman Begins",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "V for Vendetta",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Batman",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Batman v Superman: Dawn of Justice",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Schindler's List",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Man of Steel",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inception",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Departed",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Prestige",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "There Will Be Blood",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Matrix",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Wolf of Wall Street",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "Find characters with a moral conflict like The Joker": {
+    "intent": {
+      "reference_entity": "The Joker",
+      "reference_type": "character",
+      "reference_context": null,
+      "target_type": "characters",
+      "matching_concept": "moral conflict"
+    },
+    "candidates": [
+      {
+        "name": "Penny Fleck",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "The Joker",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Murray Franklin",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Alfred Pennyworth",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Bruce Wayne / The Batman",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Dr. Jonathan Crane / Scarecrow",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Bruce Wayne / Batman",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Jack Torrance",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Rachel Dawes",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Diana Prince / Wonder Woman",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "V",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Bane",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "K / Joe",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "The Narrator",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Lex Luthor",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Patrick Bateman",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "John Doe",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Thanos",
+        "type": "character",
+        "relevant": null
+      }
+    ]
+  },
+  "Characters who give up their own dreams for someone they love": {
+    "intent": {
+      "reference_entity": null,
+      "reference_type": null,
+      "reference_context": null,
+      "target_type": "characters",
+      "matching_concept": "sacrificing dreams for love"
+    },
+    "candidates": [
+      {
+        "name": "Sara Goldfarb",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Marion Silver",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Joel Barish",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Mary Jane Watson",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Jenny Curran",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "The Narrator",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Clementine Kruczynski",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Avinash 'Avi' Arora",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Murphy 'Barfi' Johnson",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Marla Singer",
+        "type": "character",
+        "relevant": null
+      }
+    ]
+  },
+  "Characters driven by obsession like Terence Fletcher": {
+    "intent": {
+      "reference_entity": "Terence Fletcher",
+      "reference_type": "character",
+      "reference_context": "Whiplash",
+      "target_type": "characters",
+      "matching_concept": "obsession"
+    },
+    "candidates": [
+      {
+        "name": "Terence Fletcher",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Clarice Starling",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Jenny Curran",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Teddy Daniels",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Tyler Durden",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Theodore Twombly",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Murphy 'Barfi' Johnson",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Leonard Shelby",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "The Narrator",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "William Somerset",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Janardhan 'Jordan' Jakhar",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Logan / Wolverine",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Harry Potter",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Joel Barish",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Bellatrix Lestrange",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Commodus",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Dr. Hannibal Lecter",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Dom Cobb",
+        "type": "character",
+        "relevant": null
+      }
+    ]
+  },
+  "Characters torn between duty and family like Cooper": {
+    "intent": {
+      "reference_entity": "Cooper",
+      "reference_type": "character",
+      "reference_context": null,
+      "target_type": "characters",
+      "matching_concept": "torn between duty and family"
+    },
+    "candidates": [
+      {
+        "name": "Lieutenant Dan Taylor",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Teddy Daniels",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Jenny Curran",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Dom Cobb",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "The Narrator",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Clarice Starling",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Captain Benjamin Willard",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Murphy 'Barfi' Johnson",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Billy Costigan",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Rick Blaine",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Joel Barish",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Marion Silver",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Terence Fletcher",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Captain Vidal",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Theo Faron",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Logan / Wolverine",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Janardhan 'Jordan' Jakhar",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Rahul Raichand",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Patrick Bateman",
+        "type": "character",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for a bittersweet goodbye scene": {
+    "intent": {
+      "reference_entity": null,
+      "reference_type": null,
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "bittersweet goodbye"
+    },
+    "candidates": [
+      {
+        "name": "Exit Music (For A Film) — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bye Bye Bye — *NSYNC",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Will Survive — Demi Lovato",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bad As I Used To Be (From F1® The Movie) — Chris Stapleton",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "790001 (Outro) — Sono Lem",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "New Divide — Linkin Park",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Badri Ki Dulhania (Title Track) — Dev Negi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "505 — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wanna Be Yours — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for a triumphant comeback montage": {
+    "intent": {
+      "reference_entity": null,
+      "reference_type": null,
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "triumphant comeback"
+    },
+    "candidates": [
+      {
+        "name": "BABY I'M BACK — The Kid LAROI",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Will Survive — Demi Lovato",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Homecoming — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "790001 (Outro) — Sono Lem",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bad As I Used To Be (From F1® The Movie) — Chris Stapleton",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "See You Again (feat. Kali Uchis) — Tyler, The Creator",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Destined For Greatness — Tobi & Manny",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Winning Speech — Karan Aujla",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Sunflower - Spider-Man: Into the Spider-Verse — Post Malone",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Out of Time — The Weeknd",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A song about heartbreak and moving on": {
+    "intent": {
+      "reference_entity": null,
+      "reference_type": null,
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "heartbreak and moving on"
+    },
+    "candidates": [
+      {
+        "name": "Bye Bye Bye — *NSYNC",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Cry — Cigarettes After Sex",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Exit Music (For A Film) — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "drivers license — Olivia Rodrigo",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Summertime Sadness — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Summer Of '69 — Bryan Adams",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Motion Sickness — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "O Baby Dont Break My Heart — Abhijeet",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Good Life — Kanye West",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "A tense, paranoid movie about identity": {
+    "intent": {
+      "reference_entity": null,
+      "reference_type": null,
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "tense, paranoid, identity"
+    },
+    "candidates": [
+      {
+        "name": "Gone Girl",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inception",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Zodiac",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Joker",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Interstellar",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Oldboy",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Parasite",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Matrix",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Shutter Island",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for a quiet moment of regret": {
+    "intent": {
+      "reference_entity": null,
+      "reference_type": null,
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "quiet moment of regret"
+    },
+    "candidates": [
+      {
+        "name": "Softly — Karan Aujla",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Chamber Of Reflection — Mac DeMarco",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Sorry — Justin Bieber",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Reflections — The Neighbourhood",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "The Moment — KSI",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Mirrors — Justin Timberlake",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Pray For Me (with Kendrick Lamar) — The Weeknd",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Be Quiet and Drive (Far Away) — Deftones",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Silver Soul — Beach House",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Instant Crush (feat. Julian Casablancas) — Daft Punk",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "Movies similar to Titanic": {
+    "intent": {
+      "reference_entity": "Titanic",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "similarity"
+    },
+    "candidates": [
+      {
+        "name": "Schindler's List",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Shining",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Apocalypse Now",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inglourious Basterds",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Prestige",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Dead Poets Society",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Black Swan",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Thor: Ragnarok",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Blade Runner 2049",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "V for Vendetta",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Interstellar",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Eternal Sunshine of the Spotless Mind",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Her",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Requiem for a Dream",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      }
+    ]
+  },
+  "A song that fits the emotion of Titanic's ending": {
+    "intent": {
+      "reference_entity": "Titanic",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "emotion"
+    },
+    "candidates": [
+      {
+        "name": "Exit Music (For A Film) — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Immigrant Song - Remaster — Led Zeppelin",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Swim Good — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "New Divide — Linkin Park",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Silver Soul — Beach House",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Perfect - Acoustic — Ed Sheeran",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bye Bye Bye — *NSYNC",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Novacane — Frank Ocean",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bad As I Used To Be (From F1® The Movie) — Chris Stapleton",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Norman fucking Rockwell — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Heat Waves — Glass Animals",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Experience — Ludovico Einaudi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Summer Of '69 — Bryan Adams",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wanna Be Yours — Arctic Monkeys",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "ocean eyes — Billie Eilish",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Count Me Out — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "Characters like Sherlock Holmes": {
+    "intent": {
+      "reference_entity": "Sherlock Holmes",
+      "reference_type": "character",
+      "reference_context": null,
+      "target_type": "characters",
+      "matching_concept": "character traits"
+    },
+    "candidates": [
+      {
+        "name": "Clarice Starling",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Simi",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "William Somerset",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Mary Jane Watson",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Jack Torrance",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Bellatrix Lestrange",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Rachel Dawes",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Avinash 'Avi' Arora",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Inspector Dave Toschi",
+        "type": "character",
+        "relevant": null
+      },
+      {
+        "name": "Col. Hans Landa",
+        "type": "character",
+        "relevant": null
+      }
+    ]
+  },
+  "A song for the final scene of The Godfather": {
+    "intent": {
+      "reference_entity": "The Godfather",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "songs",
+      "matching_concept": "final scene"
+    },
+    "candidates": [
+      {
+        "name": "Exit Music (For A Film) — Radiohead",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Bad As I Used To Be (From F1® The Movie) — Chris Stapleton",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "All The Stars (with SZA) - From \"Black Panther: The Album\" — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Will Survive — Demi Lovato",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Tujhko Jo Paaya — Pritam",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Are Rafta Rafta Dekho — Kishore Kumar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Love You — Pritam",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Good Life — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Calling (Spider-Man: Across the Spider-Verse) (Metro Boomin & Swae Lee, NAV, feat. A Boogie Wit da Hoodie) — Metro Boomin",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Human Nature — Michael Jackson",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Norman fucking Rockwell — Lana Del Rey",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Father Stretch My Hands Pt. 1 — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Count Me Out — Kendrick Lamar",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Resonance — Home",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "790001 (Outro) — Sono Lem",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Smooth Criminal - 2012 Remaster — Michael Jackson",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Experience — Ludovico Einaudi",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "Can't Have Everything — Drake",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Wonder — Kanye West",
+        "type": "song",
+        "relevant": null
+      },
+      {
+        "name": "I Know The End — Phoebe Bridgers",
+        "type": "song",
+        "relevant": null
+      }
+    ]
+  },
+  "Movies that feel like The Shawshank Redemption": {
+    "intent": {
+      "reference_entity": "The Shawshank Redemption",
+      "reference_type": "movie",
+      "reference_context": null,
+      "target_type": "movies",
+      "matching_concept": "feel"
+    },
+    "candidates": [
+      {
+        "name": "The Shawshank Redemption",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Shining",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Forrest Gump",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Kabhi Khushi Kabhie Gham",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Schindler's List",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Se7en",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "The Matrix",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inglourious Basterds",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Zodiac",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Man of Steel",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Requiem for a Dream",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Interstellar",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Children of Men",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Fight Club",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "There Will Be Blood",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Ex Machina",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Pan's Labyrinth",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Taxi Driver",
+        "type": "movie",
+        "relevant": null
+      },
+      {
+        "name": "Inception",
+        "type": "movie",
         "relevant": null
       }
     ]
